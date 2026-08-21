@@ -4,9 +4,3 @@ spring:
   config:
     import: optional:configserver:http://localhost:8888
 
-gcp:
-  project-id: project-00e6ad8d-07ac-4315-820
-  bucket:
-    name: trip-diary-gallery-bucket
-  credentials:
-    location: classpath:gcp-service-account.json
